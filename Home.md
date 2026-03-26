@@ -87,7 +87,9 @@ Equity represents **ownership value**. For example, a car worth $25,000 represen
 
 ## Usage Example
 
-Suppose an arbitration chamber has multiple branches, each with its own ledger. Ledger can **aggregate all branches** into a single system to compute global balances and reports in real time.
+Suppose an arbitration chamber operates several branches, each maintaining its own ledger to record all financial transactions carried out by that branch. To efficiently manage the chamber's finances at a global level, it is necessary to compute the overall financial balance of all branches from their respective ledgers in a single operation.
+
+Ledger provides exactly this capability: it can aggregate the financial data of multiple branches into a single system. Each branch's ledger is recorded individually, and all transactions from each branch are entered as movements in the corresponding accounts.
 
 ---
 
