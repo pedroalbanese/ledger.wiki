@@ -1,7 +1,5 @@
 # Ledger: General Ledger
 
-**Albanese, Pedro F. (2021)**
-
 A unified financial tracking system built in Go using the [Ledger](https://github.com/pedroalbanese/ledger) tool. It provides a robust and efficient way to manage financial records. Ledger enables precise transaction recording using **double-entry accounting** and is compatible with tools such as [GNUPlot](https://gnuplot.sourceforge.net/) and [GNUCash](https://www.gnucash.org/).
 
 ---
