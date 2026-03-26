@@ -14,7 +14,7 @@ Ledger is financial management software for personal or business use. It is cros
 
 ## Command Line Usage
 
-```bash
+```
 Usage of ledger:
   -b string
         Begin date of transaction processing. (default "1970/01/01")
@@ -42,7 +42,7 @@ Usage of ledger:
 
 The **limport** tool converts CSV files into Ledger format. Most banks provide CSV exports that can be imported:
 
-```bash
+```
 Usage: limport -f <ledger-file> <account> <csv file>
   -allow-matching
         Include imported transactions that match existing ledger transactions.
@@ -67,7 +67,7 @@ Usage: limport -f <ledger-file> <account> <csv file>
 Over time, the journal may become very large. Although Ledger is fast, navigating a large journal can be confusing.  
 To mitigate this, an **equity tool** allows archiving past transactions:
 
-```bash
+```
 Usage of equity:
   -b string
         Begin date of transaction processing. (default "1970/01/01")
