@@ -97,48 +97,48 @@ Ledger provides exactly this capability: it can aggregate the financial data of 
 
 ```ledger
 2022/01/01 Opening balances
-    Equity:Opening Balance                -4000.00
-    Assets:Arbitration Chamber             4000.00
+    Equity:Opening Balance                                              -4000.00
+    Assets:Arbitration Chamber                                           4000.00
 
 2022/01/01 Administration Fee
-    Assets:Arbitration Chamber             1200.00
-    Income:Revenue                        -1200.00
+    Assets:Arbitration Chamber                                           1200.00
+    Income:Revenue                                                      -1200.00
 
 2022/02/05 Mediator Fees
-    Assets:Arbitration Chamber             -700.00
-    Expenses:Mediator Fees                  700.00
+    Assets:Arbitration Chamber                                           -700.00
+    Expenses:Mediator Fees                                                700.00
 
 2022/03/15 Administration Fee
-    Assets:Arbitration Chamber             2000.00
-    Income:Revenue                        -2000.00
+    Assets:Arbitration Chamber                                           2000.00
+    Income:Revenue                                                      -2000.00
 
 2022/05/10 Lawyer Fees
-    Assets:Arbitration Chamber            -3500.00
-    Expenses:Lawyer Fees                   3500.00
+    Assets:Arbitration Chamber                                          -3500.00
+    Expenses:Lawyer Fees                                                 3500.00
 
 2022/06/20 Administration Fee
-    Assets:Arbitration Chamber             1500.00
-    Income:Revenue                        -1500.00
+    Assets:Arbitration Chamber                                           1500.00
+    Income:Revenue                                                      -1500.00
 
 2022/07/25 Interpreter Service
-    Assets:Arbitration Chamber             -900.00
-    Expenses:Interpreter Services           900.00
+    Assets:Arbitration Chamber                                           -900.00
+    Expenses:Interpreter Services                                         900.00
 
 2022/08/30 Administration Fee
-    Assets:Arbitration Chamber             1800.00
-    Income:Revenue                        -1800.00
+    Assets:Arbitration Chamber                                           1800.00
+    Income:Revenue                                                      -1800.00
 
 2022/09/15 Travel Expenses
-    Assets:Arbitration Chamber            -2200.00
-    Expenses:Travel Expenses               2200.00
+    Assets:Arbitration Chamber                                          -2200.00
+    Expenses:Travel Expenses                                             2200.00
 
 2022/11/10 Administration Fee
-    Assets:Arbitration Chamber             2500.00
-    Income:Revenue                        -2500.00
+    Assets:Arbitration Chamber                                           2500.00
+    Income:Revenue                                                      -2500.00
 
 2022/12/20 Expert Fees
-    Assets:Arbitration Chamber            -4500.00
-    Expenses:Expert Fees                   4500.00
+    Assets:Arbitration Chamber                                          -4500.00
+    Expenses:Expert Fees                                                 4500.00
 ```
 
 ---
@@ -150,20 +150,20 @@ ledger -f Journal.txt bal
 ```
 
 ```ledger
-Assets                                1200.00
-Assets:Arbitration Chamber            1200.00
-Expenses                             11800.00
-Expenses:Travel Expenses              2200.00
-Expenses:Lawyer Fees                  3500.00
-Expenses:Mediator Fees                 700.00
-Expenses:Expert Fees                  4500.00
-Expenses:Interpreter Services          900.00
-Equity                               -4000.00
-Equity:Opening Balance               -4000.00
-Income                               -9000.00
-Income:Revenue                       -9000.00
----------------------------------------------
-                                         0.00
+Assets                                                                  1200.00
+Assets:Arbitration Chamber                                              1200.00
+Expenses                                                               11800.00
+Expenses:Travel Expenses                                                2200.00
+Expenses:Lawyer Fees                                                    3500.00
+Expenses:Mediator Fees                                                   700.00
+Expenses:Expert Fees                                                    4500.00
+Expenses:Interpreter Services                                            900.00
+Equity                                                                 -4000.00
+Equity:Opening Balance                                                 -4000.00
+Income                                                                 -9000.00
+Income:Revenue                                                         -9000.00
+-------------------------------------------------------------------------------
+                                                                           0.00
 ```
 
 ---
@@ -175,11 +175,28 @@ ledger -f Journal.txt reg
 ```
 
 ```ledger
-2022/02/05 Mediator Fees       Expenses:Mediator Fees      700.00     700.00
-2022/05/10 Lawyer Fees         Expenses:Lawyer Fees       3500.00    4200.00
-2022/07/25 Interpreter Service Expenses:Interpreter Services 900.00    5100.00
-2022/09/15 Travel Expenses     Expenses:Travel Expenses   2200.00    7300.00
-2022/12/20 Expert Fees         Expenses:Expert Fees       4500.00   11800.00
+2022/01/01 Opening balance Equity:Opening Balance           -4000.00   -4000.00
+2022/01/01 Opening balance Assets:Arbitration Chamber        4000.00       0.00
+2022/01/01 Administration  Assets:Arbitration Chamber        1200.00    1200.00
+2022/01/01 Administration  Income:Revenue                   -1200.00       0.00
+2022/02/05 Mediator Fees   Assets:Arbitration Chamber        -700.00    -700.00
+2022/02/05 Mediator Fees   Expenses:Mediator Fees             700.00       0.00
+2022/03/15 Administration  Assets:Arbitration Chamber        2000.00    2000.00
+2022/03/15 Administration  Income:Revenue                   -2000.00       0.00
+2022/05/10 Lawyer Fees     Assets:Arbitration Chamber       -3500.00   -3500.00
+2022/05/10 Lawyer Fees     Expenses:Lawyer Fees              3500.00       0.00
+2022/06/20 Administration  Assets:Arbitration Chamber        1500.00    1500.00
+2022/06/20 Administration  Income:Revenue                   -1500.00       0.00
+2022/07/25 Interpreter Ser Assets:Arbitration Chamber        -900.00    -900.00
+2022/07/25 Interpreter Ser Expenses:Interpreter Services      900.00       0.00
+2022/08/30 Administration  Assets:Arbitration Chamber        1800.00    1800.00
+2022/08/30 Administration  Income:Revenue                   -1800.00       0.00
+2022/09/15 Travel Expenses Assets:Arbitration Chamber       -2200.00   -2200.00
+2022/09/15 Travel Expenses Expenses:Travel Expenses          2200.00       0.00
+2022/11/10 Administration  Assets:Arbitration Chamber        2500.00    2500.00
+2022/11/10 Administration  Income:Revenue                   -2500.00       0.00
+2022/12/20 Expert Fees     Assets:Arbitration Chamber       -4500.00   -4500.00
+2022/12/20 Expert Fees     Expenses:Expert Fees              4500.00       0.00
 ```
 
 ---
@@ -188,16 +205,15 @@ ledger -f Journal.txt reg
 
 ### CSV File
 
-```csv
-Date,Note,Payee,Amount
-2022-01-01,Forum Criminal Barra Funda,Distribution Fee,50.00
-2022-03-05,Registry Office,Property Registration,200.00
-2022-05-07,Restaurant Boa Viagem,Business Lunch,80.00
-2022-07-12,Labor Court Ruy Barbosa,Distribution Fee,40.00
-2022-09-15,Transport Company Express SP,Document Transport,30.00
-2022-11-19,Civil Registry Birth Certificate,20.00
-2022-12-03,Restaurant Familia Mancini,Business Dinner,120.00
-```
+| Date       | Note                            | Payee                    | Amount |
+|------------|---------------------------------|--------------------------|--------|
+| 2022-01-01 | Forum Criminal Barra Funda      | Distribution Fee         | 50.00  |
+| 2022-03-05 | Registry Office                 | Property Registration    | 200.00 |
+| 2022-05-07 | Restaurant Boa Viagem           | Business Lunch           | 80.00  |
+| 2022-07-12 | Labor Court Ruy Barbosa         | Distribution Fee         | 40.00  |
+| 2022-09-15 | Transport Company Express SP    | Document Transport       | 30.00  |
+| 2022-11-19 | Civil Registry                  | Birth Certificate        | 20.00  |
+| 2022-12-03 | Restaurant Familia Mancini      | Business Dinner          | 120.00 |
 
 ### Convert CSV to Ledger
 
@@ -210,38 +226,38 @@ Date,Note,Payee,Amount
 ```ledger
 ; Forum Criminal Barra Funda
 2022/01/01 Distribution Fee
-    Liabilities:MasterCard       -50.00
-    Expenses:Fees                 50.00
+    Liabilities:MasterCard                                                -50.00
+    Expenses:Fees                                                          50.00
 
 ; Registry Office
 2022/03/05 Property Registration
-    Liabilities:MasterCard      -200.00
-    Expenses:Registry            200.00
+    Liabilities:MasterCard                                               -200.00
+    Expenses:Registry                                                     200.00
 
 ; Restaurant Boa Viagem
 2022/05/07 Business Lunch
-    Liabilities:MasterCard       -80.00
-    Expenses:Meals                80.00
+    Liabilities:MasterCard                                                -80.00
+    Expenses:Meals                                                         80.00
 
 ; Labor Court Ruy Barbosa
 2022/07/12 Distribution Fee
-    Liabilities:MasterCard       -40.00
-    Expenses:Fees                 40.00
+    Liabilities:MasterCard                                                -40.00
+    Expenses:Fees                                                          40.00
 
 ; Transport Company Express SP
 2022/09/15 Document Transport
-    Liabilities:MasterCard       -30.00
-    Expenses:Transport            30.00
+    Liabilities:MasterCard                                                -30.00
+    Expenses:Transport                                                     30.00
 
 ; Civil Registry
 2022/11/19 Birth Certificate
-    Liabilities:MasterCard       -20.00
-    Expenses:Certificates         20.00
+    Liabilities:MasterCard                                                -20.00
+    Expenses:Certificates                                                  20.00
 
 ; Restaurant Familia Mancini
 2022/12/03 Business Dinner
-    Liabilities:MasterCard      -120.00
-    Expenses:Meals               120.00
+    Liabilities:MasterCard                                               -120.00
+    Expenses:Meals                                                        120.00
 ```
 
 ---
@@ -252,8 +268,10 @@ Date,Note,Payee,Amount
 include MasterCard.txt
 
 2022/01/01 Opening balances
-    Equity:Opening Balance        -4000.00
-    Assets:Arbitration Chamber     4000.00
+    Equity:Opening Balance                                              -4000.00
+    Assets:Arbitration Chamber                                           4000.00
+
+[...]
 ```
 
 ---
@@ -271,12 +289,12 @@ Assets - Liabilities = Net Worth
 ```
 
 ```ledger
-Assets                                  1200.00
-Assets:Arbitration Chamber              1200.00
-Liabilities                             -540.00
-Liabilities:MasterCard                  -540.00
------------------------------------------------
-                                         660.00
+Assets                                                                  1200.00
+Assets:Arbitration Chamber                                              1200.00
+Liabilities                                                             -540.00
+Liabilities:MasterCard                                                  -540.00
+-------------------------------------------------------------------------------
+                                                                         660.00
 ```
 
 ---
@@ -294,22 +312,21 @@ Income - Expenses = Cash Flow
 ```
 
 ```ledger
-Expenses                                12340.00
-Expenses:Meals                             80.00
-Expenses:Certificates                      20.00
-Expenses:Travel Expenses                 2200.00
-Expenses:Lawyer Fees                     3500.00
-Expenses:Mediator Fees                    700.00
-Expenses:Expert Fees                     4500.00
-Expenses:Business Dinners                 120.00
-Expenses:Registry                         200.00
-Expenses:Interpreter Services             900.00
-Expenses:Fees                              90.00
-Expenses:Transport                         30.00
-Income                                  -9000.00
-Income:Revenue                          -9000.00
-------------------------------------------------
-                                         3340.00
+Expenses                                                               12340.00
+Expenses:Certificates                                                     20.00
+Expenses:Expert Fees                                                    4500.00
+Expenses:Fees                                                             90.00
+Expenses:Interpreter Services                                            900.00
+Expenses:Lawyer Fees                                                    3500.00
+Expenses:Meals                                                           200.00
+Expenses:Mediator Fees                                                   700.00
+Expenses:Registry                                                        200.00
+Expenses:Transport                                                        30.00
+Expenses:Travel Expenses                                                2200.00
+Income                                                                 -9000.00
+Income:Revenue                                                         -9000.00
+-------------------------------------------------------------------------------
+                                                                        3340.00
 ```
 
 ---
