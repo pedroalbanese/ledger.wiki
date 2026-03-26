@@ -1,0 +1,5 @@
+The Persian scholar **Muhammad ibn Musa al-Khwarizmi** (9th century) is often credited as a pioneer of algebra, and his work profoundly influenced the development of commercial mathematics. However, the **double-entry bookkeeping system**, which is the foundation of modern accounting, was formalized in the 15th century by the Italian mathematician and Franciscan friar **Luca Pacioli** in his work *Summa de Arithmetica, Geometria, Proportioni et Proportionalità* (1494).
+
+Although accounting practices developed significantly in the Islamic world — with sophisticated commercial records since the early days of Islam — the double-entry system as we know it today is generally attributed to Renaissance Europe, particularly the Italian merchant republics (Venice, Genoa, Florence). Nevertheless, some scholars argue that similar double-entry practices existed in the Islamic world centuries earlier, influencing Italian merchants through Mediterranean trade.
+
+In short: modern accounting has **significant Islamic influences** in its mathematics and commercial practices, but the double-entry system as we know it was consolidated in Renaissance Italy.
