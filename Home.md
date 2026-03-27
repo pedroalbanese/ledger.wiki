@@ -207,7 +207,7 @@ For liabilities, as mentioned, most banks will generate a comma-separated values
 ### CSV File
 
 | Date       | Note                            | Payee                    | Amount |
-|------------|---------------------------------|--------------------------|--------|
+|------------|---------------------------------|--------------------------|-------:|
 | 2022-01-01 | Forum Criminal Barra Funda      | Distribution Fee         | 50.00  |
 | 2022-03-05 | Registry Office                 | Property Registration    | 200.00 |
 | 2022-05-07 | Restaurant Boa Viagem           | Business Lunch           | 80.00  |
