@@ -202,6 +202,7 @@ ledger -f Journal.txt reg
 ---
 
 ## CSV Import Example
+For liabilities, as mentioned, most banks will generate a comma-separated values file that can be easily parsed into Ledger format using the limport tool.
 
 ### CSV File
 
@@ -216,10 +217,13 @@ ledger -f Journal.txt reg
 | 2022-12-03 | Restaurant Familia Mancini      | Business Dinner          | 120.00 |
 
 ### Convert CSV to Ledger
+The limport tool will convert the document into Ledger format using the following command:
 
 ```bash
 ./limport -f Main.txt --date-format "2006-01-02" --set-search Expenses Liabilities CSV.csv
 ```
+
+Generating the output:
 
 ### Output (MasterCard.txt)
 
