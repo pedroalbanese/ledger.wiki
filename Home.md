@@ -281,6 +281,7 @@ include MasterCard.txt
 ---
 
 ## Net Worth
+Net worth is the difference between a company's total assets and its total liabilities. It represents the net value that owners or shareholders have invested in the company, that is, the residual value after all obligations have been paid.
 
 **Formula:**
 
@@ -304,6 +305,7 @@ Liabilities:MasterCard                                                  -540.00
 ---
 
 ## Cash Flow
+Cash flow is a term used in finance to represent the movement of money into and out of a company, organization, or individual. In other words, it is the record of all financial transactions that occur over a given period, whether they are receipts (income) or payments (expenses).
 
 **Formula:**
 
