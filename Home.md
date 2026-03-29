@@ -4,6 +4,7 @@
 
 - [General Ledger](General-Ledger) – Overview, command usage, import, equity, examples, net worth, cash flow, conclusion
 - [Setup](Setup) – How to compile in Go and Crystal
+- [History](History) – Origins of Double-entry Account
 
 ---
 
