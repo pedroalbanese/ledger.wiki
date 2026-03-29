@@ -11,7 +11,7 @@
 ## Compiling in Go
 
 1. Clone repository:
-git clone https://github.com/pedroalbanese/ledger.git
+git clone https://github.com/pedroalbanese/ledger.git  
 cd  cmd/ledger
 
 2. Compile the program:
