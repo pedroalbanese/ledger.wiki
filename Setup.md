@@ -1,4 +1,4 @@
-# Setup
+# Ledger: Setup
 
 ## Requirements
 - Go compiler (>=1.12) for Go version
