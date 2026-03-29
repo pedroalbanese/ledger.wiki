@@ -29,7 +29,7 @@ git clone https://github.com/pedroalbanese/ledger.git
 cd ledger
 
 2. Compile with Crystal:
-crystal build crystal/main.cr -o ledger
+crystal build crystal/ledger.cr -o ledger
 
 3. Run Ledger:
 ./ledger -f Journal.txt bal
