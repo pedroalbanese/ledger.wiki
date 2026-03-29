@@ -1,19 +1,9 @@
 # Ledger: Home
 
-## Index
+## Wiki Index
 
-1. [Overview](#overview)
-2. [Command Line Usage](#command-line-usage)
-3. [Import Tool](#import-tool)
-4. [Equity](#equity)
-5. [Examples](#examples)
-   - [Journal](#example-journal)
-   - [Balance](#balance-example)
-   - [Register](#register-example)
-   - [CSV Import](#csv-import-example)
-6. [Net Worth](#net-worth)
-7. [Cash Flow](#cash-flow)
-8. [Conclusion](#conclusion)
+- [General Ledger](General-Ledger) – Overview, command usage, import, equity, examples, net worth, cash flow, conclusion
+- [Setup](Setup.md) – How to compile in Go and Crystal
 
 ---
 
