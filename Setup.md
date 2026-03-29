@@ -12,10 +12,10 @@
 
 1. Clone repository:
 git clone https://github.com/pedroalbanese/ledger.git  
-cd  cmd/ledger
+cd  ledger
 
 2. Compile the program:
-go build -o ledger main.go
+go build -o ledger cmd/ledger/main.go
 
 3. Run Ledger:
 ./ledger -f Journal.txt bal
