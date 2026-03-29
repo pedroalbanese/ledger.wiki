@@ -27,7 +27,7 @@ go build -o equity cmd/equity/main.go cmd/equity/print.go
 ## Compiling in Crystal  
 
 1. Clone repository:  
-git clone https://github.com/pedroalbanese/ledger.git
+git clone https://github.com/pedroalbanese/ledger.git  
 cd legder
 
 2. Compile with Crystal:  
