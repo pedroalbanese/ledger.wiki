@@ -178,7 +178,7 @@ Example:
 ```
     2025/01/01 Opening Balance
         Assets:Bank        1000
-        Equity:Opening   -1000
+        Equity:Opening    -1000
 ```
 This is used when:
 - Migrating systems
