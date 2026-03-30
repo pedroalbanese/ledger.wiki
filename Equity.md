@@ -50,19 +50,19 @@ This transaction represents the cumulative balances of all accounts up to the se
 
 ### Generate opening balances from a ledger file
 ```
-crystal equity.cr -f Journal.txt
+./equity -f Journal.txt
 ```
 ### Generate balances within a specific date range
 ```
-crystal equity.cr -f Journal.txt -b 2024/01/01 -e 2024/12/31
+./equity -f Journal.txt -b 2024/01/01 -e 2024/12/31
 ```
 ### Filter by payee
 ```
-crystal equity.cr -f Journal.txt --payee=Salary
+./equity -f Journal.txt --payee=Salary
 ```
 ### Read from stdin
 ```
-cat Journal.txt | crystal equity.cr -f -
+cat Journal.txt | ./equity -f -
 ```  
 ---
 
