@@ -36,8 +36,8 @@ When a customer deposits money into a bank:
 ```
 The bank records:
 ```
-    Assets:Cash            +1000
-    Liabilities:Deposits   +1000
+    Assets:Cash             1000
+    Liabilities:Deposits   -1000
 ```
 Why?
 
@@ -54,8 +54,8 @@ When a bank issues a loan:
 ```
 The entries are:
 ```
-    Assets:Loans           +5000
-    Liabilities:Deposits   +5000
+    Assets:Loans            5000
+    Liabilities:Deposits   -5000
 ```
 This is critical:
 
