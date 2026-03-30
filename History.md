@@ -122,7 +122,7 @@ in ledger-style tools.
 
 ## Relation to Ledger CLI
 
-Tools like `ledger-cli` (and your implementation in Crystal) are **modern abstractions of the same centuries-old system**, with key properties:
+Tools like `ledger-cli` (and the implementation in Crystal) are **modern abstractions of the same centuries-old system**, with key properties:
 
 ### 1. Plain Text as Source of Truth
 
@@ -169,7 +169,7 @@ This mirrors the **append-only ledger model** used in financial systems.
 
 ### 4. Opening Balances and Equity
 
-Your `equity` tool reflects a real-world concept:
+The `equity` tool reflects a real-world concept:
 
 - Banks and companies periodically generate **opening balance entries**
 - These summarize all prior activity into a single starting point
@@ -189,7 +189,7 @@ This is used when:
 
 ### 5. Data Import (Limport)
 
-Your `limport` tool mirrors real banking workflows:
+The `limport` tool mirrors real banking workflows:
 
 - Banks export CSV statements
 - Systems ingest and classify transactions
