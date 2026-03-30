@@ -48,7 +48,6 @@ crystal build crystal/equity.cr -o equity
 ```
 ./ledger -f Journal.txt bal
 ```
-
 ---
 
 ## Optional Tools  
