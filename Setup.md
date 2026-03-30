@@ -13,7 +13,7 @@
 1. Clone repository:  
 ```
 git clone https://github.com/pedroalbanese/ledger.git  
-cd  ledger
+cd ledger
 ```
 
 2. Compile the program:  
