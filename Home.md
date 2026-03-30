@@ -28,7 +28,13 @@ It runs on Windows, GNU/Linux, BSD/Unix, Raspberry Pi, and macOS.
 
 ---
 
+## Simple Journal
+```
+YYYY/MM/DD Payee
+    Assets:Bank      1000
+    Income:Salary   -1000
+```
 ## Command Line Usage
-```bash
+```
 ledger -f Journal.txt bal
 ledger -f Journal.txt reg
