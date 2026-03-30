@@ -17,6 +17,17 @@ It runs on Windows, GNU/Linux, BSD/Unix, Raspberry Pi, and macOS.
 
 ---
 
+## Core Features
+
+- **Hierarchical Accounts:** Assets, Liabilities, Equity, Income, Expenses  
+- **Full Auditability:** Every transaction is explicitly recorded; balances are derived, never stored  
+- **Flexible Reporting:** Balances, registers, statistics, and period-based summaries  
+- **Data Import:** CSV ingestion through the `limport` tool  
+- **Opening Balances:** Generate synthetic equity snapshots with the `equity` tool  
+- **Cross-platform CLI:** Pure command-line interface with minimal dependencies
+
+---
+
 ## Command Line Usage
 ```bash
 ledger -f Journal.txt bal
