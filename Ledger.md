@@ -3,7 +3,9 @@
 The `ledger` tool is a command-line utility for double-entry accounting. It reads text files (*ledger files*) containing transactions and generates reports such as balances, filtered registers, and statistics.
 
 ## General Usage
+```
 ./ledger [OPTIONS] COMMAND [FILTERS]
+```
 
 - `OPTIONS` — parameters that adjust command behavior.
 - `COMMAND` — the action to execute.
