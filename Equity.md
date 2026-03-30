@@ -1,4 +1,4 @@
-# Ledger: Equity — Opening Balance Transaction Generator
+# Ledger: Equity
 
 The `equity` tool is a command-line utility designed to generate an **"Opening Balances" transaction** based on accumulated balances from a given period in a ledger file.
 
