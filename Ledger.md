@@ -30,22 +30,29 @@ The `ledger` tool is a command-line utility for double-entry accounting. It read
 
 ## Usage Examples
 #### Show balance of all accounts
+```
 ./ledger -f Journal.txt bal
-
+```
 ##### Show balance for asset accounts only
+```
 ./ledger -f Journal.txt bal Assets
-
+```
 ##### Display filtered register for expenses
+```
 ./ledger -f Journal.txt reg Expenses
-
+```
 ##### Monthly register of all accounts
+```
 ./ledger -f Journal.txt --period=Monthly reg
-
+```
 ##### Show ledger statistics
+```
 ./ledger -f Journal.txt stats
-
+```
 ##### Read ledger from stdin and show balance
+```
 cat Journal.txt | ./ledger -f - bal
+```
 
 ## Summary
 This module of `ledger` allows you to:
