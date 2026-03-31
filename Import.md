@@ -86,6 +86,7 @@ limport.cr -f Journal.txt --scale=0.01 Assets:Bank transactions.csv
 
 A CSV row like:
 ```
+    Date,Payee,Amount 
     03/15/2025,Supermarket,-50.25
 ```
 May become:
