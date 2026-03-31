@@ -7,7 +7,7 @@
 - [Ledger](Ledger) – Main Tool — Command and Option Reference
 - [Import](Import) – Import Tool — CSV Importer for Ledger
 - [Equity](Equity) – Equity — Opening Balance Transaction Generator
-- [History](History) – Origins of Double-entry Account
+- [History](History) – Origins of Double-Entry Accounting
 
 ---
 
