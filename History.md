@@ -1,3 +1,5 @@
+# Ledger: History — Origins of Double-Entry Accounting
+
 The Persian scholar **Muhammad ibn Musa al-Khwarizmi** (9th century) is often credited as a pioneer of algebra, and his work profoundly influenced the development of commercial mathematics. However, the double-entry bookkeeping system, which is the foundation of modern accounting, was formalized in the 15th century by the Italian mathematician and Franciscan friar **Luca Pacioli** in his work *Summa de Arithmetica, Geometria, Proportioni et Proportionalità* (1494).
 
 During the Middle Ages, two distinct approaches to calculation coexisted in Europe: **abacists** relied on physical tools like the abacus to manipulate quantities, while **algorists** performed arithmetic directly with written numerals, following procedural rules derived from the Hindu-Arabic number system; this separation of tangible computation from symbolic manipulation laid the conceptual groundwork for formalized, step-by-step procedures—what we now recognize as algorithms—by emphasizing systematic, repeatable operations independent of instruments.
