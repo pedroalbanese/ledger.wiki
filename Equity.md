@@ -48,19 +48,19 @@ This transaction represents the cumulative balances of all accounts up to the se
 
 ## Usage Examples
 
-### Generate opening balances from a ledger file
+#### Generate opening balances from a ledger file
 ```
 ./equity -f Journal.txt
 ```
-### Generate balances within a specific date range
+#### Generate balances within a specific date range
 ```
 ./equity -f Journal.txt -b 2024/01/01 -e 2024/12/31
 ```
-### Filter by payee
+#### Filter by payee
 ```
 ./equity -f Journal.txt --payee=Salary
 ```
-### Read from stdin
+#### Read from stdin
 ```
 cat Journal.txt | ./equity -f -
 ```  
