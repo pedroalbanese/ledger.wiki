@@ -21,7 +21,7 @@ cd ledger
 go build -o ledger cmd/ledger/main.go cmd/ledger/print.go  
 go build -o limport cmd/limport/main.go cmd/limport/print.go  
 go build -o equity cmd/equity/main.go cmd/equity/print.go
-go build -o llint cmd/llint/main.go cmd/llint/print.go
+go build -o llint cmd/llint/main.go
 ```
 
 3. Run Ledger:  
