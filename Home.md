@@ -38,6 +38,7 @@ YYYY/MM/DD Payee
 ```
 ledger -f Journal.txt bal
 ledger -f Journal.txt reg
+```
 
 **Summary**
 
