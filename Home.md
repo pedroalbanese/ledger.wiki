@@ -42,7 +42,7 @@ ledger -f Journal.txt reg
 
 **Summary**
 
-The ledger for equity should have a positive balance, and the cash flow should be negative. If this is not the case, it indicates a loss.
+The ledger for net worth should have a positive balance, and the cash flow should be negative. If this is not the case, it indicates a loss.
 
 | Account Type  | Normal Balance | In Ledger (sign) |
 |---------------|----------------|------------------|
