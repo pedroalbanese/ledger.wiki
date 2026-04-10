@@ -38,3 +38,15 @@ YYYY/MM/DD Payee
 ```
 ledger -f Journal.txt bal
 ledger -f Journal.txt reg
+
+**Summary**
+
+The ledger for equity should have a positive balance, and the cash flow should be negative. If this is not the case, it indicates a loss.
+
+| Account Type  | Normal Balance | In Ledger (sign) |
+|---------------|----------------|------------------|
+| Assets        | Debit          | Positive (+)     |
+| Liabilities   | Credit         | Negative (-)     |
+| Equity        | Credit         | Negative (-)     |
+| Income        | Credit         | Negative (-)     |
+| Expenses      | Debit          | Positive (+)     |
